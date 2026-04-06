@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.CadastroController">
+<center>
+   <VBox alignment="CENTER" BorderPane.alignment="CENTER">
+      <children>
+         <Label styleClass="title-3" text="Criar Conta">
+            <VBox.margin>
+               <Insets bottom="25.0" />
+            </VBox.margin></Label>
+         <VBox alignment="CENTER" prefHeight="200.0" prefWidth="100.0" spacing="10.0">
+            <children>
+               <TextField fx:id="campoUsuario" promptText="Usuário" style="-fx-background-color: transparent; -fx-border-style: hidden hidden solid hidden;" styleClass="center-pill" />
+               <TextField fx:id="campoMatricula" promptText="Matrícula" style="-fx-background-color: transparent; -fx-border-style: hidden hidden solid hidden;" styleClass="center-pill" />
+               <PasswordField fx:id="campoSenha" promptText="Senha" style="-fx-background-color: transparent; -fx-border-style: hidden hidden solid hidden;" />
+               <PasswordField fx:id="confirmPasswordField" promptText="Confirmar Senha" style="-fx-background-color: transparent; -fx-border-style: hidden hidden solid hidden;" />
+            </children>
+         </VBox>
+         <HBox alignment="TOP_CENTER" prefHeight="100.0" prefWidth="200.0" spacing="60.0">
+            <children>
+               <Button mnemonicParsing="false" onAction="#onVoltarClick" prefHeight="36.0" prefWidth="95.0" text="Voltar" />
+               <Button mnemonicParsing="false" onAction="#onCadastrarClick" prefHeight="36.0" prefWidth="95.0" styleClass="accent" text="Criar Conta" />
+            </children>
+            <padding>
+               <Insets top="10.0" />
+            </padding>
+         </HBox>
+      </children>
+      <BorderPane.margin>
+         <Insets />
+      </BorderPane.margin>
+      <padding>
+         <Insets left="24.0" right="24.0" />
+      </padding>
+   </VBox>
+</center>
+<left>
+   <Pane prefHeight="200.0" prefWidth="250.0" style="-fx-background-color: #004c94;" BorderPane.alignment="CENTER">
+   </Pane>
+</left>
+</BorderPane>
